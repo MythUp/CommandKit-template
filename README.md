@@ -149,8 +149,8 @@ register(example);
 **Prerequisites:**
 - Java 25 (or as specified in `build.gradle`)
 - Gradle 8.x
-- Fabric Loader 0.16.0+
-- Minecraft 26.2+
+- Fabric Loader 0.20.1+
+- Minecraft 26.4
 
 **Building the mod:**
 ```bash
